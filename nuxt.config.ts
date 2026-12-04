@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import resumeSchema from "@jsonresume/schema";
 import yaml from "@rollup/plugin-yaml";
 import { parse } from "yaml";
 import type { ZodType } from "zod";
@@ -14,6 +15,9 @@ const card = validate(cardSchema, "content/card.yaml");
 validate(footerSchema, "content/footer.yaml");
 validate(errorSchema, "content/error.yaml");
 validate(personSchema, "content/person.yaml");
+resumeSchema.validate(parse(readFileSync("content/resume.yaml", "utf8")), (errors, valid) => {
+  if (!valid) throw new Error(`content/resume.yaml: ${JSON.stringify(errors, null, 2)}`);
+});
 
 export default defineNuxtConfig({
   compatibilityDate: "2026-11-18",
