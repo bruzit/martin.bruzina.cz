@@ -52,7 +52,7 @@ jobs:
       - run: npm test
       - id: deploy
         run: |
-          npx --yes wrangler@4 pages deploy .output/public --project-name martin-bruzina-cz --branch "$BRANCH"
+          npx wrangler pages deploy .output/public --project-name martin-bruzina-cz --branch "$BRANCH"
           jq -r 'select(.type == "pages-deploy-detailed") | "url=\(.url)"' "$WRANGLER_OUTPUT_FILE_PATH" >> "$GITHUB_OUTPUT"
         env:
           BRANCH: ${{ github.head_ref || 'main' }}
