@@ -1,0 +1,225 @@
+basics:
+  name: Martin Bružina
+  label: Senior Platform Engineer
+  email: martin@bruzina.cz
+  phone: "+420 775 714 324"
+  summary: >-
+    I like to improve both people and technology. I started from scratch as an e-commerce developer and have worked up
+    to become a SaaS product engineering manager. Along the way, I gained a working knowledge of cloud application
+    development, QA / QE, SRE / DevOps, and some knowledge of how SaaS works. My colleagues mostly appreciate my clear
+    vision, that I treat them with care, and my broad technological overview.
+  location:
+    address: Hrázka 619/34
+    postalCode: "621 00"
+    city: Brno
+    region: South Moravia
+    countryCode: CZ
+  profiles:
+    - network: LinkedIn
+      username: martin-bruzina
+      url: https://www.linkedin.com/in/martin-bruzina
+    - network: GitHub
+      username: bruzina
+      url: https://github.com/bruzina
+    - network: Facebook
+      username: martin.bruzina
+      url: https://www.facebook.com/martin.bruzina/
+work:
+  - name: BruzIT
+    position: Founder
+    location: Brno
+    startDate: "2026-10"
+    summary: Part-time automation business.
+  - name: I.CA (via Inventi)
+    position: Consultant
+    startDate: "2025-11"
+    endDate: "2025-12"
+    summary: Introducing DevOps practices.
+  - name: Notino
+    position: Senior Platform Engineer
+    location: Brno
+    startDate: "2024-03"
+    summary: >-
+      I specialize in Linux-based technologies and automation, focusing on enhancing operational efficiency and
+      development workflows.
+    highlights:
+      - "Kubernetes management: deploying and maintaining Kubernetes clusters using kubectl, Kustomize, Helm charts, and Argo CD"
+      - "Introduced a Service Maturity Model: 23 aspects in 6 groups (operations, security, 3R, performance efficiency, cost optimization and scalability, sustainability)"
+      - Built, AI-assisted, a Backstage (Spotify Portal) plugin that evaluates catalog systems against the Service Maturity Model
+      - Moved the Kubernetes setup from YAML IaC to Terraform GitOps
+      - "GitHub administration: governance, automation using Terraform, and GitHub self-hosted runners"
+      - "Harbor administration: installation, configuration using Terraform, monitoring"
+      - "Grafana Cloud: dashboards and alert management"
+      - "Cluster configuration: setting up Kubernetes clusters"
+      - "Secret management: SealedSecrets, External Secrets Operator, Azure Workload Identity (AZWI)"
+      - "Technology integration: proofs of concept for new technologies like Harbor and Kubernetes IaC"
+  - name: Chyron
+    position: Engineering Leader and DevOps
+    location: Brno
+    startDate: "2022-01"
+    endDate: "2024-02"
+    summary: >-
+      Managing Chyron SaaS product engineering: a small engineering team (three backend developers, two frontend
+      developers, one tester, and one cloud ops). Tight cooperation with the Product Manager, DevOps, and other
+      engineering leaders on cross-product initiatives. Responsible for people, processes, project management, and
+      end-to-end customer delivery.
+    highlights:
+      - Established SRE in the company without prior cloud or SaaS competence
+      - "Managed and built the observability platform: Grafana, Grafana Loki, Prometheus, Alertmanager, Uptime Kuma"
+      - "Managed and built SRE GitOps: IaC (Terraform) and CaC (Ansible) automated by workflows changing static and dynamic environments in AWS (VMs, Docker, Kubernetes: AWS EKS and Argo CD)"
+      - Implemented SRE, DevOps, and management best practices and processes
+      - Built the SRE team and onboarded the first products under SRE control
+      - Managed the SaaS product transition from DC to AWS
+      - Experimented with various tools (e.g., 360-degree feedback, asynchronous meetings)
+  - name: Chyron
+    position: DevOps Engineer and Scrum Master
+    location: Brno
+    startDate: "2020-12"
+    endDate: "2021-12"
+    summary: >-
+      Laying a foundation of SRE, working on Chyron SaaS products transition from DC to AWS. Implementing Scrum in the
+      team. Helping with Scrum and various team, cross-team, and company-wide engineering processes.
+    highlights:
+      - "Built a new DevOps stack based on GitOps, IaC, GitLab, Terraform, Ansible, AWS, Docker, Kubernetes, ELK, Prometheus, Grafana"
+      - "Pushed forward security, DevOps, and software engineering best practices: helped other Scrum Masters with Scrum implementation, proposed and executed SRE strategy, proposed the Customer Issues process"
+      - Took over product infrastructure from the original US and Norway teams
+      - Migrated Chyron Weather infrastructure to AWS
+      - Implemented Scrum and the release process in the team
+  - name: Konica Minolta Business Solutions Czech
+    position: DevOps Engineer
+    location: Brno
+    startDate: "2020-10"
+    endDate: "2020-11"
+    summary: DevOps and software development (Linux, Bash, Python, Kubernetes, Helm) on Workplace Hub. The project was cancelled during the probation period.
+  - name: Career break
+    position: Full-time self-study
+    startDate: "2020-04"
+    endDate: "2020-09"
+    summary: Frontend, backend, DevOps and SRE.
+  - name: SolarWinds
+    position: Engineering Manager
+    location: Brno
+    startDate: "2018-01"
+    endDate: "2020-03"
+    summary: >-
+      Managing and leading two self-organized teams focused on Loggly SaaS product development in Scrum and Scrumban.
+      Managed large-scale distributed system development and QE, built 2 teams, and shifted work from firefighting mode
+      through a stabilization phase to feature delivery.
+    highlights:
+      - "Built two teams from scratch: hiring, onboarding, team forming"
+      - Transferred knowledge of a complex cloud application from the overseas team (San Francisco) completely to Brno
+      - "Solved production and customer issues, product firefighting and stabilization: upgrades to supported technologies, scalability fixes, transition to AWS"
+      - Stakeholder cooperation and coordination
+      - Team and people management and development
+      - Technical initiatives management, encouraging innovation
+      - Epics and user stories breakdown facilitation
+      - "Introduced world-class engineering: industry best practices, automation, and security"
+      - On-call as an escalation point
+  - name: X-Trader.cz s.r.o.
+    position: Team Leader and Manager
+    location: Brno
+    startDate: "2014-09"
+    endDate: "2017-11"
+    summary: Independently managed the XEBIS division (e-commerce web, ERP, CRM) with P&L responsibility from 2014-09-01 until its discontinuation in 2017-11; all phases of the SaaS/cloud application life cycle; 10-member team; customer relationship, HR, ops and finance.
+    highlights:
+      - Implemented an agile approach to project management (Kanban and Scrum)
+      - Significantly reduced technical debt, automated toil
+      - Built a friendly and positive company culture
+  - name: X-Trader.sk s.r.o., organizačná zložka zahraničnej osoby
+    position: Foreign Branch Supervisor
+    location: Trenčín
+    startDate: "2010-09"
+    endDate: "2015-01"
+    summary: Management and operations of the Slovak branch of X-Trader.cz s.r.o. (organizačná zložka) with P&L responsibility.
+    highlights:
+      - "Office establishment, hiring, and people management"
+      - Office management; supervision of shop marketing, sales, customer support and logistics of goods
+      - Office termination and operations hand-over
+  - name: X-Trader.cz s.r.o.
+    position: SaaS Application Developer
+    location: Brno
+    startDate: "2010-01"
+    endDate: "2014-08"
+    summary: Developed e-commerce products focusing on security, reliability, and maintainability.
+    highlights:
+      - Requirements elicitation, analysis, and design
+      - Leading a small team
+      - "Development: PHP, MySQL, JS, CSS and HTML"
+      - Testing, user support
+      - Linux server management and DevOps, Bash scripting
+  - name: X-Trader.cz s.r.o.
+    position: Startup Co-founder
+    location: Brno
+    startDate: "2008-08"
+    endDate: "2010-01"
+    summary: Co-founded the company (e-commerce brand Wayfarer). Business development, customer care, start-up IT support, administration and formal obligations of the company.
+    highlights:
+      - Startup profitable in the first year of business, growth in the following years
+projects:
+  - name: Xebis
+    description: Unincorporated group for open-source automation (shell scripting, CI, IaC, GitOps); predecessor of BruzIT.
+    startDate: "2018"
+    endDate: "2026"
+  - name: phpXEBIS
+    entity: X-Trader.cz s.r.o.
+    description: X-Trader E-Business Information System in PHP and MySQL; successor of xlXEBIS (named XEBIS until renamed in 2018). After 2017-11 under an ex-colleague's supervision.
+    startDate: "2009-09"
+    endDate: "2019"
+  - name: xlXEBIS
+    entity: X-Trader.cz s.r.o.
+    description: First internal ERP-like information system, in Excel and macros (originally XEBIS, renamed retroactively).
+    startDate: "2008-09"
+    endDate: "2009-10"
+education:
+  - institution: Brno University of Technology, Faculty of Business and Management
+    studyType: Ing.
+    area: Corporate management and economics
+    startDate: "2008"
+    endDate: "2010"
+  - institution: Brno University of Technology, Faculty of Business and Management
+    studyType: Bc.
+    area: Managerial informatics
+    startDate: "2005"
+    endDate: "2008"
+  - institution: Gymnázium Studentská 11, Havířov
+    studyType: Secondary (8-year grammar school)
+    startDate: "1996"
+    endDate: "2004"
+publications:
+  - name: How Do We Do Cloud at SolarWinds Brno?
+    publisher: Root.cz
+    releaseDate: "2018-05-15"
+    url: https://www.root.cz/pr-clanky/how-do-we-do-cloud-at-solarwinds-brno/
+  - name: "7: Výběr špatné personálky a absolutní přežitky v HR (podcast guest)"
+    publisher: Fuckupy recruiterů
+    releaseDate: "2021"
+    url: https://ceskepodcasty.cz/podcast/fuckupy-recruiteru/7-vyber-spatne-personalky-a-absolutni-prezitky-v-hr-martin-bruzina-software-engineer
+  - name: Truly HA Harbor (talk)
+    publisher: KCD Czech & Slovak 2026, Prague
+    releaseDate: "2026-05-21"
+    url: https://kcd-czech-slovak-2026.sessionize.com/session/1197114
+  - name: "Harbor: Notino's Container Registry"
+    publisher: Notino IT @ BlogIn (internal)
+    releaseDate: "2026-09-24"
+skills:
+  - name: Platform and DevOps
+    keywords: [Linux, Bash, Kubernetes, kubectl, Kustomize, Helm, Argo CD, Terraform, Ansible, Docker, Harbor, GitOps, SealedSecrets, External Secrets Operator]
+  - name: Cloud
+    keywords: [AWS, AWS EKS, Azure Workload Identity]
+  - name: Forge and CI
+    keywords: [GitHub, GitHub self-hosted runners, GitLab, GitLab Runners]
+  - name: Observability
+    keywords: [Grafana, Grafana Loki, Prometheus, Alertmanager, Grafana Cloud, ELK]
+  - name: Development
+    keywords: [PHP, MySQL, JavaScript, HTML, CSS, Python, Go, Vue.js]
+  - name: Leadership and process
+    keywords: [Engineering management, SRE, QA / QE, Scrum, Kanban, P&L, Hiring]
+languages:
+  - language: Czech
+    fluency: Native (C2)
+  - language: Slovak
+    fluency: Native (C2)
+  - language: English
+    fluency: Full professional (B2–C1)
+  - language: Russian
+    fluency: Elementary (A2)
