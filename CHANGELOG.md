@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.11.0](https://github.com/bruzit/martin.bruzina.cz/compare/v0.10.0...v0.11.0) (2026-12-04)
+
+### Features
+
+* add cv data validated against the json resume schema ([e08761a](https://github.com/bruzit/martin.bruzina.cz/commit/e08761a5985dd01ab6cc1c2f0a4b2cb2e50b481c))
+
 ## [0.10.0](https://github.com/bruzit/martin.bruzina.cz/compare/v0.9.0...v0.10.0) (2026-11-25)
 
 ### Features
