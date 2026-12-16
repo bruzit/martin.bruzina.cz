@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.11.1](https://github.com/bruzit/martin.bruzina.cz/compare/v0.11.0...v0.11.1) (2026-12-16)
+
+### Bug Fixes
+
+* **deps:** nest unctx magic-string under unctx in lockfile ([b647ae6](https://github.com/bruzit/martin.bruzina.cz/commit/b647ae632e2b418aea923bbd1e57c8adfcec8a54))
+
 ## [0.11.0](https://github.com/bruzit/martin.bruzina.cz/compare/v0.10.0...v0.11.0) (2026-12-04)
 
 ### Features
