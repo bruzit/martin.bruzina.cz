@@ -8,6 +8,8 @@
 
 Personal web of Martin Bružina: e-business card, CV and blog. Today it is the e-business card, a static [Nuxt](https://nuxt.com/) site; the CV and the blog come later.
 
+Maturity: `v0`, best-effort support.
+
 ## Features
 
 - E-business card: photo, bio, consulting offer, contact, legal footer with the address on a map of your choice.
