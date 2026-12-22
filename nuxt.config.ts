@@ -9,12 +9,14 @@ import { cardSchema } from "./schemas/card";
 import { errorSchema } from "./schemas/error";
 import { footerSchema } from "./schemas/footer";
 import { personSchema } from "./schemas/person";
+import { privacySchema } from "./schemas/privacy";
 
 const validate = <T>(schema: ZodType<T>, file: string) => schema.parse(parse(readFileSync(file, "utf8")));
 const card = validate(cardSchema, "content/card.yaml");
 validate(footerSchema, "content/footer.yaml");
 validate(errorSchema, "content/error.yaml");
 validate(personSchema, "content/person.yaml");
+validate(privacySchema, "content/privacy.yaml");
 resumeSchema.validate(parse(readFileSync("content/resume.yaml", "utf8")), (errors, valid) => {
   if (!valid) throw new Error(`content/resume.yaml: ${JSON.stringify(errors, null, 2)}`);
 });

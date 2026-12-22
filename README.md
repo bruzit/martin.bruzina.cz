@@ -35,7 +35,7 @@ The dev server runs at <http://localhost:3000>.
 
 ## Usage
 
-- Change the texts in [`content/`](content/): `card.yaml` (the card), `footer.yaml` (legal footer), `person.yaml` (head tags and JSON-LD), `error.yaml` (404 and error page), `resume.yaml` (CV data, not shown yet). A build fails on invalid data and says which field is wrong.
+- Change the texts in [`content/`](content/): `card.yaml` (the card), `footer.yaml` (legal footer), `person.yaml` (head tags and JSON-LD), `error.yaml` (404 and error page), `privacy.yaml` (privacy page), `resume.yaml` (CV data, not shown yet). A build fails on invalid data and says which field is wrong.
 - Build the static site into `.output/public`:
 
   ```shell

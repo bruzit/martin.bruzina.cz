@@ -73,6 +73,7 @@ test("_headers sets security headers and hashes every inline script", async ({ r
 
 for (const [path, expectedErrors] of [
   ["/", []],
+  ["/privacy", []],
   ["/nonsense", ["404 (Not Found)", "[NUXT_E1005]"]],
 ] as const) {
   test(`${path} runs under the CSP without violations or unexpected console errors`, async ({ page }) => {
