@@ -14,6 +14,7 @@ export const footerSchema = z.strictObject({
   icoHref: z.url({ protocol: /^https$/ }),
   register: z.string(),
   year: z.int().min(2026),
+  privacy: z.string(),
 });
 
 export type Footer = z.infer<typeof footerSchema>;

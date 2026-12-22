@@ -18,7 +18,7 @@ test("legal paragraph is one paragraph in text flow", async ({ page }) => {
 });
 
 test("copyright names the holder", async ({ page }) => {
-  await expect(footer(page).locator("p").last()).toHaveText("© 2026 Martin Bružina");
+  await expect(footer(page).locator("p").last()).toHaveText("Privacy · © 2026 Martin Bružina");
 });
 
 test("links point to their targets", async ({ page }) => {
@@ -27,6 +27,7 @@ test("links point to their targets", async ({ page }) => {
     "Ing. Martin Bružina": "https://martin.bruzina.cz/",
     "Martin Bružina": "https://martin.bruzina.cz/",
     "75597381": "https://rzp.gov.cz/portal/en/vyhledani?q=75597381",
+    Privacy: "/privacy",
     "Google Maps": `https://www.google.com/maps/search/?api=1&query=${address}`,
     "Mapy.com": `https://mapy.com/fnc/v1/search?query=${address}`,
     "Apple Maps": `https://maps.apple.com/search?query=${address}`,

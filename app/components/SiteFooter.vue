@@ -39,6 +39,6 @@ const card = computed(() => root.value?.closest("article") ?? undefined);
         </template>
       </UPopover>
       · IČO <a :href="footer.icoHref" :class="link">{{ footer.ico }}</a> · {{ footer.register }}</p>
-    <p class="text-right">© {{ footer.year }} <a :href="footer.home" :class="link">{{ footer.holder }}</a></p>
+    <p class="text-right"><a href="/privacy" :class="link">{{ footer.privacy }}</a> · © {{ footer.year }} <a :href="footer.home" :class="link">{{ footer.holder }}</a></p>
   </footer>
 </template>
