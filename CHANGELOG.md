@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.13.1](https://github.com/bruzit/martin.bruzina.cz/compare/v0.13.0...v0.13.1) (2026-12-30)
+
+### Bug Fixes
+
+* state that the harbor article is internal ([49b7d27](https://github.com/bruzit/martin.bruzina.cz/commit/49b7d27fd937f4800737568ff686d17e198c521c))
+
 ## [0.13.0](https://github.com/bruzit/martin.bruzina.cz/compare/v0.12.0...v0.13.0) (2026-12-30)
 
 ### Features
