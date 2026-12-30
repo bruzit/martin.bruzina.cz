@@ -30,6 +30,8 @@ jobs:
     name: Deploy
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
     environment: ${{ github.event_name == 'push' && 'prod' || 'test' }}
+    env:
+      TIER: ${{ github.event_name == 'push' && 'prod' || 'test' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read

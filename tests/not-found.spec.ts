@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { titled } from "./tier";
 
 test("a missing page answers 404 with the signpost", async ({ page }) => {
   const response = await page.goto("/nonsense");
@@ -7,7 +8,7 @@ test("a missing page answers 404 with the signpost", async ({ page }) => {
   await expect(page.getByText("HTTP 404")).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("No page at /nonsense");
   await expect(page.getByText("The link is old or mistyped. Nobody was paged; pick a direction instead.")).toBeVisible();
-  await expect(page).toHaveTitle("Page not found · Martin Bružina");
+  await expect(page).toHaveTitle(titled("Page not found · Martin Bružina"));
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex");
   await expect(page.locator("footer")).toContainText("IČO 75597381");
 });

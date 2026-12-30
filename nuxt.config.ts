@@ -21,6 +21,8 @@ resumeSchema.validate(parse(readFileSync("content/resume.yaml", "utf8")), (error
   if (!valid) throw new Error(`content/resume.yaml: ${JSON.stringify(errors, null, 2)}`);
 });
 
+const tier = process.env.TIER ?? "prod";
+
 export default defineNuxtConfig({
   compatibilityDate: "2026-11-18",
   modules: ["@nuxt/ui"],
@@ -28,12 +30,14 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: "en" },
       title: card.name,
+      titleTemplate: tier === "prod" ? "%s" : `[${tier}] %s`,
       link: [
         { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32" },
         { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       ],
     },
   },
+  runtimeConfig: { public: { tier } },
   css: ["~/assets/css/main.css"],
   fonts: {
     families: [
