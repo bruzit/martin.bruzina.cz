@@ -78,14 +78,16 @@ CI also checks links with lychee and licensing with `reuse lint`.
 
 ## Integration and Deployment
 
-| Workflow                                                            | Trigger                          | Purpose                                                                                                                     |
-|---------------------------------------------------------------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| [MegaLinter](.github/workflows/megalinter.yaml)                     | Pull request                     | Lint changed files; required check `Required (MegaLinter)`                                                                  |
-| [MegaLinter Scheduled](.github/workflows/megalinter-scheduled.yaml) | Weekly, Monday 06:37 UTC; manual | Lint the whole codebase                                                                                                     |
-| [Test](.github/workflows/test.yaml)                                 | Pull request                     | Build, validate HTML, check internal links, run Playwright and Lighthouse, lint licensing; required check `Required (Test)` |
-| [Links Scheduled](.github/workflows/links-scheduled.yaml)           | Weekly, Monday 06:41 UTC; manual | Check external links                                                                                                        |
-| [Semantic Release](.github/workflows/semantic-release.yaml)         | Push to `main`                   | Version, changelog and GitHub release via the shared semantic-release action                                                |
-| [Deploy](.github/workflows/deploy.yaml)                             | Pull request; push to `main`     | Build, test and deploy to Cloudflare Pages: a smoke-checked preview per pull request, production from `main`                |
+| Workflow                                                            | Trigger                                        | Purpose                                                                                                                     |
+|---------------------------------------------------------------------|------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| [MegaLinter](.github/workflows/megalinter.yaml)                     | Pull request                                   | Lint changed files; required check `Required (MegaLinter)`                                                                  |
+| [MegaLinter Scheduled](.github/workflows/megalinter-scheduled.yaml) | Weekly, Monday 06:37 UTC; manual               | Lint the whole codebase                                                                                                     |
+| [Test](.github/workflows/test.yaml)                                 | Pull request; weekly, Monday 05:53 UTC; manual | Build, validate HTML, check internal links, run Playwright and Lighthouse, lint licensing; required check `Required (Test)` |
+| [Links Scheduled](.github/workflows/links-scheduled.yaml)           | Weekly, Monday 06:41 UTC; manual               | Check external links                                                                                                        |
+| [Semantic Release](.github/workflows/semantic-release.yaml)         | Push to `main`                                 | Version, changelog and GitHub release via the shared semantic-release action                                                |
+| [Deploy](.github/workflows/deploy.yaml)                             | Pull request; push to `main`                   | Build, test and deploy to Cloudflare Pages: a smoke-checked preview per pull request, production from `main`                |
+
+Builds with `TIER` other than `prod` show it in a banner and the page title; Deploy sets it to `test` for previews.
 
 Deploy uploads the build to [Cloudflare Pages](https://pages.cloudflare.com/) with wrangler, the Cloudflare CLI (Direct Upload).
 
@@ -101,9 +103,11 @@ Copyright © 2026 Martin Bružina. [REUSE 3.3](https://reuse.software/spec-3.3/)
 - Content, photo, icons derived from it, and visual style (`content/`, `public/photo.jpg`, `public/favicon.ico`, `public/apple-touch-icon.png`, `app/assets/css/`, `app/app.config.ts`): all rights reserved, [`LICENSES/LicenseRef-Proprietary.txt`](LICENSES/LicenseRef-Proprietary.txt).
 - Third party, fetched at build: Bootstrap Icons (MIT), Simple Icons (CC0 1.0), Libre Franklin (SIL OFL 1.1). The Mapy.com mark and other brand marks belong to their owners.
 
+I write the texts myself, only the page was built with AI assistance, so the site carries no AI notice.
+
 ## References
 
-- [Nuxt](https://nuxt.com/docs) and [Nuxt UI](https://ui.nuxt.com/)
+- [Nuxt documentation](https://nuxt.com/docs) and [Nuxt UI documentation](https://ui.nuxt.com/)
 - [BruzIT GitHub Actions and Workflows](https://github.com/bruzit/github-actions-and-workflows)
 - [BruzIT Repository Template](https://github.com/bruzit/template)
 
