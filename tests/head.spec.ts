@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { expect, type Page, test } from "@playwright/test";
 import { parse } from "yaml";
+import { titled } from "./tier";
 
 const card = parse(readFileSync("content/card.yaml", "utf8"));
 const contact = (kind: string) => card.contact.items.find((item: { kind: string }) => item.kind === kind).href;
@@ -8,7 +9,7 @@ const meta = (page: Page, key: string) => page.locator(`meta[name="${key}"], met
 
 test("card page has its head tags", async ({ page }) => {
   await page.goto("/");
-  await expect(page).toHaveTitle("Martin Bružina");
+  await expect(page).toHaveTitle(titled("Martin Bružina"));
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://martin.bruzina.cz/");
   const expected = {
