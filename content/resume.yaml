@@ -198,8 +198,8 @@ publications:
     publisher: KCD Czech & Slovak 2026, Prague
     releaseDate: "2026-05-21"
     url: https://kcd-czech-slovak-2026.sessionize.com/session/1197114
-  - name: "Harbor: Notino's Container Registry"
-    publisher: Notino IT @ BlogIn (internal)
+  - name: "Harbor: Notino's Container Registry (internal article)"
+    publisher: Notino IT blog, for employees only
     releaseDate: "2026-09-24"
 skills:
   - name: Platform and DevOps
