@@ -3,6 +3,9 @@ name: Test
 
 on:
   pull_request:
+  schedule:
+    - cron: "53 5 * * 1"
+  workflow_dispatch:
 
 jobs:
   test:
