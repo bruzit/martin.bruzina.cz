@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.13.0](https://github.com/bruzit/martin.bruzina.cz/compare/v0.12.0...v0.13.0) (2026-12-30)
+
+### Features
+
+* mark previews with their tier ([9d1928d](https://github.com/bruzit/martin.bruzina.cz/commit/9d1928d3537a37f2696d43952c932ca701f41211))
+
 ## [0.12.0](https://github.com/bruzit/martin.bruzina.cz/compare/v0.11.1...v0.12.0) (2026-12-22)
 
 ### Features
